@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.webp" width="100%" alt="A quiet sunset over layered mountain ridges" />
+  <img src="profile-banner.webp" width="100%" alt="A quiet sunset over layered mountain ridges" />
   <br />
   <h1>Tanay Gupta</h1>
   <p><strong>Code, coffee, and the occasional existential crisis.</strong></p>
@@ -18,7 +18,7 @@
 
 ---
 
-<img align="right" src="assets/tanay-pixel-cat.gif" width="118" alt="A little pixel cat swishing its tail" />
+<img align="right" src="tanay-pixel-cat.gif" width="118" alt="A little pixel cat swishing its tail" />
 
 ### A little about me
 
