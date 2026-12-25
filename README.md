@@ -36,11 +36,9 @@ A tiny internet printing club for photos, poems, and doodles, collected on a the
 
 <a href="https://tanaygupta.com"><img src="assets/toolbox.svg" width="100%" alt="Toolbox: Python, Java, Flutter, React, FastAPI, Firebase, Docker, IBM watsonx" /></a>
 
-<br /><br />
+<br />
 
 <a href="https://tanaygupta.com"><img src="assets/ending.svg" width="100%" alt="To be continued. A black and white pixel cat swishes its tail in front of the moon." /></a>
-
-<br /><br />
 
 <sub>Made with curiosity, caffeine, and probably too many open tabs.</sub>
 <br /><br />
