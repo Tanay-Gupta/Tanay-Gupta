@@ -5,7 +5,7 @@
 <br />
 
 I build software at the intersection of **AI, systems, and thoughtful product experience**.<br />
-Currently a **Client Value Engineer at IBM** and pursuing an **M.Tech in AI & ML at BITS Pilani**.
+Currently an **AI Engineer @ IBM** and pursuing an **M.Tech in AI & ML at BITS Pilani**.
 
 Usually experimenting with an idea, polishing a product, or finding out why something that worked five minutes ago no longer works.
 
